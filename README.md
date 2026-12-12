@@ -72,7 +72,7 @@ Edit `backend/.env`:
 
 ```env
 GEMINI_API_KEY=your_api_key_here
-GEMINI_MODEL=gemini-3.8-flash
+GEMINI_MODEL=gemini-3.5-flash-lite
 CORS_ORIGINS=http://localhost:5173,http://127.0.0.1:5173
 MAX_FILE_SIZE_MB=10
 MAX_FILES_COUNT=6
