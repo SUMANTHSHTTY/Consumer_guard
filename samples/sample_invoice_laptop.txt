@@ -1,0 +1,20 @@
+TAX INVOICE / RETAIL RECEIPT (SAMPLE FOR TESTING)
+---------------------------------------------------
+Seller: NovaMart Electronics Pvt. Ltd. (Online Marketplace: ShopSphere India)
+Invoice Number: INV-SS-2026-88412
+Order ID: ORD-9920145
+Invoice Date: 2026-06-15
+Payment Mode: UPI (Reference Redacted)
+
+Customer Name: [REDACTED]
+Delivery City: Bengaluru, Karnataka
+
+Item Description: AeroTech AeroBook Pro 14 Laptop (16GB RAM / 512GB SSD, Silver)
+Serial Number: ATBP14-2026-004918
+Quantity: 1
+Taxable Value: INR 55,000.00
+IGST (18%): INR 9,900.00
+Total Amount Paid: INR 64,900.00
+
+Warranty Note on Invoice: 1-Year Standard Manufacturer Onsite Warranty by AeroTech India Ltd.
+Return Policy: 7-day replacement for transit damage/DOA via ShopSphere India.

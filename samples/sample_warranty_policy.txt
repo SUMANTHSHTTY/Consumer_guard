@@ -1,0 +1,18 @@
+AEROTECH INDIA LTD. - STANDARD HARDWARE WARRANTY TERMS (SAMPLE)
+------------------------------------------------------------------
+Product Covered: AeroBook Pro 14 Series
+Warranty Period: 12 months from the original date of retail purchase shown on valid GST tax invoice.
+
+What is Covered:
+- Manufacturing defects in motherboard, display panel, keyboard, battery (up to 6 months), and internal storage.
+- Free repair or replacement of defective parts at authorized AeroTech Service Centers.
+- If the same hardware defect recurs 3 times within the warranty period, customer may request replacement evaluation.
+
+Exclusions (Not Covered):
+1. Physical cracks, impact damage, dents, or liquid/moisture ingress.
+2. Unauthorized repairs or opening of device chassis by non-authorized technicians.
+3. Consumables, cosmetic scratches, or third-party software issues.
+
+Claim Requirements:
+- Original GST invoice, serial number verification, and service job sheet.
+- Written rejection memo must be issued by service engineer if claim is declined under exclusions.

@@ -1,0 +1,6 @@
+CUSTOMER SUPPORT CONVERSATION TRANSCRIPT (SAMPLE)
+-------------------------------------------------
+[2026-10-18 11:20 AM] Customer: Hi, my AeroBook Pro 14 display started flickering and went completely black yesterday. Invoice INV-SS-2026-88412, purchased 2026-06-15.
+[2026-10-18 11:24 AM] Support Agent (Ticket #AT-77410): Please visit our Indiranagar Authorized Service Center for inspection.
+[2026-10-21 04:15 PM] Customer: I visited the service center today. The technician refused to repair it under warranty saying "display blackouts are treated as physical damage" even though there is zero crack or liquid damage, and refused to give a written job sheet.
+[2026-10-22 10:05 AM] Support Agent: As per service center update, display replacement will be chargeable at INR 18,500. Ticket closed.
