@@ -52,7 +52,7 @@ export default function AboutPage() {
           </div>
           <ul className="text-sm text-slate-600 space-y-1.5 list-disc pl-5">
             <li>Uploaded documents are processed in memory and not permanently stored.</li>
-            <li>Interactions opt out of server storage (`store=False`) by default.</li>
+            <li>Interactions opt out of server storage (<code>store=False</code>) by default.</li>
             <li>Uploaded files are treated as untrusted data to defend against prompt injection.</li>
             <li>Users are reminded to redact sensitive financial/identity numbers before upload.</li>
           </ul>
@@ -78,7 +78,7 @@ export default function AboutPage() {
         </h2>
         <p className="text-sm text-slate-300">
           Frontend: React, Vite, Tailwind CSS, Lucide Icons, jsPDF • Backend: Python, FastAPI,
-          Pydantic • AI: Official Google Gen AI SDK (`google-genai`)
+          Pydantic • AI: Official Google Gen AI SDK (<code>google-genai</code>)
         </p>
       </div>
     </div>
